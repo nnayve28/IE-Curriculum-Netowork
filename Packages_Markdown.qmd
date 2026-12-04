@@ -245,8 +245,7 @@ catalog.
 IME 326, and senior design (IME 481 → 482 → 483). The lower division is a long, seven-level math,
 physics and engineering chain. The IME upper division is a separate, shallower cluster that starts
 at STAT 321 and IME 301. Thirteen core courses are left out because students take them at very
-different times. PHYS 132 and PHYS 133 are the old numbers for PHYS 142 and PHYS 143, so the same
-physics courses appear under both numbers.
+different times.
 
 # Step 2: Which courses hold it together
 
@@ -302,7 +301,7 @@ Next, the network goes into **CurricularComplexity**. MATH 141 and MATH 142 have
 the highest overall importance score (**cruciality**, blocking plus delay), and MATH 143 is in the top
 five. These are the same courses the centrality step picked out. Math and statistics also have the
 highest DFW rates of any subject group: a median of about 16% for core math and statistics courses,
-against about 1% for core IME courses. In Heileman's terms, these courses combine high
+against about 1% for core IME courses. These courses combine high
 **structural** complexity (their position in the network) with high **instructional** complexity
 (how hard they are to pass), which is where students are most likely to be delayed.
 
@@ -400,7 +399,6 @@ admitted from Fall 2023 on have reached it.
 # Next steps
 
 1. Add the official quarter-catalog prerequisites and compare them with the network built here.
-2. Merge renumbered courses (PHYS 132/133 → PHYS 142/143) before building the network.
-3. Compare groups: freshman vs. transfer admits, and earlier vs. later cohorts.
-4. Build the second event log (term-by-term status) and start the survival analysis.
-5. Turn each step above into a hands-on tutorial section.
+2. Compare groups: freshman vs. transfer admits, and earlier vs. later cohorts.
+3. Build the second event log (term-by-term status) and start the survival analysis.
+4. Turn each step above into a hands-on tutorial section.
